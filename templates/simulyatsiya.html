@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Ом Заңы Симуляциясы{% endblock %}
+
+{% block content %}
+<h2>⚙️ Интерактивті Симуляция: Ом Заңы ($I = V / R$)</h2>
+<p>Кернеу мен кедергіні өзгертіп, ток күшінің өзгеруін бақылаңыз.</p>
+
+<div class="row p-3 bg-light border rounded">
+    <div class="col-md-6">
+        <label for="voltage-slider" class="form-label">
+            Кернеу (V): <strong id="voltage-value">10</strong> Вольт
+        </label>
+        <input type="range" class="form-range" min="0" max="50" value="10" step="0.5" id="voltage-slider">
+    </div>
+    <div class="col-md-6">
+        <label for="resistance-slider" class="form-label">
+            Кедергі (R): <strong id="resistance-value">20</strong> Ом
+        </label>
+        <input type="range" class="form-range" min="1" max="100" value="20" step="1" id="resistance-slider">
+    </div>
+
+    <div class="col-12 mt-3">
+        <h3>Нәтиже:</h3>
+        <h4 class="alert alert-success">
+            Ток күші (I) = <span id="current-output">0.500</span> Ампер
+        </h4>
+    </div>
+</div>
+{% endblock %}

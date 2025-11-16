@@ -1,0 +1,106 @@
+/*
+ * --------------------------------------------------
+ * "Электромагнетизм Порталы" үшін ғылыми-классикалық стиль
+ * --------------------------------------------------
+ */
+
+/* * 1. Негізгі шрифттерді өзгерту
+ * Біз негізгі мәтін үшін классикалық "serif" (Georgia) шрифтін,
+ * ал тақырыптар үшін оқуға оңай "sans-serif" (Roboto) шрифтін қолданамыз.
+ */
+
+/* Google Fonts-тан шрифттерді импорттау (міндетті емес, бірақ әдемі) */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Georgia&display=swap');
+
+body {
+    /* Негізгі мәтін үшін классикалық шрифт */
+    font-family: 'Georgia', serif;
+
+    /* Оқуды жеңілдету үшін жолдар арасын сәл ашу */
+    line-height: 1.7;
+
+    /* Беттің негізгі фоны (аздап сұр) */
+    background-color: #f8f9fa;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand {
+    /* Тақырыптар үшін заманауи және оқуға оңай шрифт */
+    font-family: 'Roboto', 'Segoe UI', 'Helvetica Neue', sans-serif;
+    font-weight: 700;
+    /* Тақырыптарды қалың ету */
+}
+
+/* * 2. Түстерді өзгерту (Bootstrap-ты "ғылыми" стильге келтіру)
+ * Көк түсті "ғылыми" (academic blue) қою көкке ауыстырамыз.
+ */
+
+/* Bootstrap-тың негізгі "primary" түсін (көк) қайта анықтау */
+:root {
+    --bs-primary: #003366;
+    /* Қою ғылыми көк */
+    --bs-primary-rgb: 0, 51, 102;
+    --bs-link-color: #003366;
+    /* Сілтемелер түсі */
+    --bs-link-hover-color: #0055aa;
+    /* Сілтемені басқандағы түс */
+}
+
+/* Батырмалар мен сілтемелер жаңа түсті автоматты түрде алуы үшін */
+.btn-primary {
+    --bs-btn-bg: #003366;
+    --bs-btn-border-color: #003366;
+    --bs-btn-hover-bg: #002244;
+    --bs-btn-hover-border-color: #002244;
+}
+
+.accordion-button {
+    /* Аккордеон тақырыптарының шрифтін өзгерту */
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+}
+
+.accordion-button:not(.collapsed) {
+    /* Аккордеон ашылғандағы түс */
+    background-color: #e7f0f7;
+    /* Ашық көк */
+    color: #003366;
+}
+
+/* * 3. Менюді (Navbar) жақсарту
+ * Стандартты 'bg-dark' орнына біздің негізгі түсімізді қолдану
+ */
+.navbar.bg-dark {
+    background-color: #003366 !important;
+    /* !important - Bootstrap-ты міндетті түрде қайта анықтау */
+}
+
+/*
+ * 4. Басқа да ұсақ-түйектер
+ */
+
+/* Дәрістердегі 'embed' видеоларға әдемі көлеңке беру */
+.ratio.border {
+    border-radius: .375rem;
+    /* Bootstrap-тың 'rounded' класымен бірдей */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Тесттегі дұрыс жауап */
+.list-group-item-success {
+    background-color: #e0f8e9;
+    color: #2e7d32;
+    border-color: #b7e9c7;
+}
+
+/* Тесттегі қате жауап */
+.list-group-item-danger {
+    background-color: #fdebee;
+    color: #c62828;
+    border-color: #f7c6c5;
+}

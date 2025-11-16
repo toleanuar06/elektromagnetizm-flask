@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block title %}Басты бет - Электромагнетизм{% endblock %}
+
+{% block content %}
+<div class="p-5 mb-4 bg-light rounded-3">
+    <div class="container-fluid py-5">
+        <h1 class="display-5 fw-bold">🔬 Электр және Магнетизм Порталы</h1>
+        <p class="col-md-8 fs-4">
+            Физиканың осы таңғажайып саласын зерттеуге арналған
+            интерактивті ғылыми-білім беру ресурсы.
+        </p>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-4">
+        <h2>📖 Дәрістер</h2>
+        <p>Толыққанды видео және мәтіндік материалдар.</p>
+        <a href="/darister" class="btn btn-primary">Көру</a>
+    </div>
+    <div class="col-md-4">
+        <h2>⚙️ Симуляциялар</h2>
+        <p>Физикалық заңдылықтарды интерактивті зерттеңіз.</p>
+        <a href="/simulyatsiya" class="btn btn-primary">Іске қосу</a>
+    </div>
+    <div class="col-md-4">
+        <h2>🧠 Тесттер</h2>
+        <p>Өз біліміңізді тексеріп, бекітіңіз.</p>
+        <a href="/testter" class="btn btn-primary">Бастау</a>
+    </div>
+</div>
+{% endblock %}

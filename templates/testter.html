@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Тесттер{% endblock %}
+
+{% block content %}
+<h2 class="mb-4">🧠 Білімді Тексеру Тесті</h2>
+
+<script>
+    const quizQuestions = {{ questions | tojson }};
+</script>
+<div id="quiz-container" class="bg-light p-4 rounded border">
+
+    <h3 id="question-title">Сұрақ жүктелуде...</h3>
+
+    <div id="options-container" class="list-group mt-4">
+    </div>
+
+    <button id="next-button" class="btn btn-primary mt-4" style="display: none;">Келесі</button>
+
+    <div id="result-container" style="display: none;">
+        <h4>Тест аяқталды!</h4>
+        <p class="fs-5">Сіздің нәтижеңіз: <span id="score">0</span> / <span id="total-questions">0</span></p>
+        <button id="restart-button" class="btn btn-success">Қайта бастау</button>
+    </div>
+</div>
+{% endblock %}

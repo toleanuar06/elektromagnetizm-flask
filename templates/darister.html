@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Дәрістер{% endblock %}
+
+{% block content %}
+<h2 class="mb-4">📖 Дәрістер Бөлімі</h2>
+<p>Бұл бөлімде электр және магнетизмнің негізгі тақырыптары бойынша дәрістер жинақталған.</p>
+
+<hr>
+
+<div class="row mb-5">
+    <div class="col-md-8">
+        <h3>1.1 Дәріс: Тізбек бөлігі үшін Ом заңы</h3>
+        <p>
+            Ом заңы - бұл электр тізбегінің бөлігі үшін негізгі заңдардың бірі.
+            Ол тізбек бөлігіндегі ток күші (I), кернеу (V) және кедергі (R)
+            арасындағы байланысты орнатады.
+        </p>
+
+        <h4>Математикалық өрнегі:</h4>
+        <p>
+            Заңның классикалық тұжырымдамасы:
+            "Тізбек бөлігіндегі ток күші осы бөліктің ұштарындағы кернеуге
+            тура пропорционал және оның кедергісіне кері пропорционал."
+        </p>
+
+        I = V*R
+
+        <p>
+            Мұндағы:
+        <ul>
+            <li>I - Ток күші (Ампер, А)</li>
+            <li>V - Кернеу (Вольт, В)</li>
+            <li>R - Кедергі (Ом, $\Omega$)</li>
+        </ul>
+        </p>
+    </div>
+
+    <div class="col-md-4">
+        <div class="ratio ratio-16x9">
+            <iframe src="https://www.youtube.com/embed/Hz7d8hY2-PM" title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+
+<hr>
+
+{% endblock %}
