@@ -13,7 +13,7 @@ app = Flask(__name__)
 
 # --- ЖАҢАДАН ҚОСЫЛДЫ: Форма қауіпсіздігі (CSRF) үшін 'SECRET_KEY' ---
 # Бұл кез келген құпия сөз болуы мүмкін
-app.config['SECRET_KEY'] = 'my_super_secret_key_12345'
+app.config['SECRET_KEY'] = ''
 # ---
 
 app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///' + os.path.join(basedir, 'site.db')
